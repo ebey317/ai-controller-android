@@ -63,7 +63,7 @@ The app uses Android accessibility APIs legitimately to translate controller inp
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Copyright © 2026 Master AI (Elijah Wilkins). All rights reserved. See [LICENSE](LICENSE).
 
 ## Author
 
